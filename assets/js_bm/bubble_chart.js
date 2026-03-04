@@ -90,7 +90,8 @@ var yearCenters = { // Center locations of the bubbles.
     2022: { x: 450, y: height / 2 },
     2023: { x: 580, y: height / 2 },
     2024: { x: 680, y: height / 2 },
-    2025: { x: 800, y: height / 2 }
+    2025: { x: 750, y: height / 2 },
+    2026: { x: 800, y: height / 2 }
     
   };
 
@@ -100,7 +101,8 @@ var yearCenters = { // Center locations of the bubbles.
     '2022': 380,
     '2023': 580,
     '2024': 750,
-    '2025': 950
+    '2025': 750,
+    '2026': 950
   };
     
 
